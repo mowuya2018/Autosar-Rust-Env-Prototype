@@ -1,0 +1,8 @@
+target/
+Cargo.lock
+*.o
+*.elf
+*.bin
+.vscode/
+.idea/
+.DS_Store
